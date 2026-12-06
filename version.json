@@ -1,7 +1,7 @@
 {
-  "version": "v8.0.2",
-  "url_exe": "https://github.com/UlisesUzcategui/stockpro-updates/releases/download/v8.0.2/StockPro_Setup_v8.0.2.exe",
-  "changelog": "-Mejora en importacion de archivos excel en ABC Ventas.\n-Inclusion de controles de busqueda de similitudes en sugerencias de compra.\n-Inclusion de rango de fechas en base de datos de ABC Ventas.\n\n",
+  "version": "v8.4.0",
+  "url_exe": "https://github.com/UlisesUzcategui/stockpro-updates/releases/download/v8.4.0/StockPro_Setup_v8.4.0.exe",
+  "changelog": "ABC Ventas y existencias: importaci\u00f3n separada, historial, edici\u00f3n manual, faltantes y sugerencias X/Y configurables.\nAsistente de compra: nuevo dise\u00f1o con m\u00e9tricas de decisi\u00f3n, stepper de cantidad, barra de cobertura, selector de lista visible y acciones Completar/Sumar/Reemplazar.\nTasas: EUR referencial del BCV con selector USD/EUR por equipo, manteniendo USD como tasa operativa.\nActualizaciones: hash SHA-256, UAC, publicaci\u00f3n de versi\u00f3n tras instalar, migraciones solo en servidor y bot\u00f3n para publicar el instalador.\nBackups: 5 copias rotativas en backups seg\u00fan d\u00eda/hora, solo en el servidor, preservadas durante actualizaciones.\nUI y calidad: KPIs clicables, modal de transacciones, mejoras visuales, tooltips, fechas y textos.",
   "mandatory": false,
-  "hash_sha256": "DB9914CF38DA0DFCB3CE3042A890255428909660BB36D9FFA0A8431C0385BCAC"
+  "hash_sha256": "3D5526EDB7F7BD9AB27C4ACEEA0ABC873A95EEFF398A1DDD7B7DAB3FA79854B3"
 }
