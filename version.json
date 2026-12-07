@@ -1,7 +1,7 @@
 {
-  "version": "v8.4.1",
-  "url_exe": "https://github.com/UlisesUzcategui/stockpro-updates/releases/download/v8.4.1/StockPro_Setup_v8.4.1.exe",
-  "changelog": " Actualizaciones: hash SHA-256, UAC, publicaci\u00f3n de versi\u00f3n despu\u00e9s de instalar, migraciones solo en servidor y bot\u00f3n para publicar el instalador.\n- Backups: 5 copias rotativas en backups, programaci\u00f3n por d\u00eda/hora, solo servidor y preservaci\u00f3n durante actualizaciones.\n- Tasas: euro referencial del BCV y selector USD/EUR por equipo, manteniendo USD como tasa operativa.\n- Asistente de compra: resumen de decisi\u00f3n, m\u00e9tricas, stepper, barra de cobertura, scroll corregido e identidad completa resaltada.\n- ABC Ventas y existencias: importaci\u00f3n separada, historial, edici\u00f3n manual, faltantes y sugerencias X/Y.\n- Dashboard: tooltips oscuros con n\u00fameros blancos, KPIs clicables y eliminaci\u00f3n de la pesta\u00f1a Gr\u00e1ficos.\n- Ayuda: secci\u00f3n de novedades actualizada desde v8.0.2 hasta v8.4.1.",
+  "version": "v8.4.2",
+  "url_exe": "https://github.com/UlisesUzcategui/stockpro-updates/releases/download/v8.4.2/StockPro_Setup_v8.4.2.exe",
+  "changelog": "Actualizaciones: hash SHA-256, UAC, publicaci\u00f3n de versi\u00f3n despu\u00e9s de instalar, migraciones solo en servidor y bot\u00f3n para publicar el instalador.\nBackups: 5 copias rotativas en backups, programaci\u00f3n por d\u00eda/hora, solo servidor y preservaci\u00f3n durante actualizaciones.\nTasas: euro referencial del BCV y selector USD/EUR por equipo, manteniendo USD como tasa operativa.\nAsistente de compra: resumen de decisi\u00f3n, m\u00e9tricas, stepper, barra de cobertura, scroll corregido e identidad completa resaltada.\nABC Ventas y existencias: importaci\u00f3n separada, historial, edici\u00f3n manual, faltantes y sugerencias X/Y.\nDashboard: tooltips oscuros con n\u00fameros blancos, KPIs clicables y eliminaci\u00f3n de la pesta\u00f1a Gr\u00e1ficos.\nAyuda: secci\u00f3n de novedades actualizada desde v8.0.2 hasta v8.4.2",
   "mandatory": false,
-  "hash_sha256": "C4B8B3708BD9A5695F8703AC19EBD315197ACDB451F9D38DBD3D7452BAC5DA71"
+  "hash_sha256": "0A73EA6EAD111EF1D55C3EA091C35D0ED4FDFC3ED50BDFBA31D4E9FB3EB75B4F"
 }
