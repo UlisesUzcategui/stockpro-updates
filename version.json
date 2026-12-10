@@ -1,7 +1,7 @@
 {
-  "version": "v8.4.2",
-  "url_exe": "https://github.com/UlisesUzcategui/stockpro-updates/releases/download/v8.4.2/StockPro_Setup_v8.4.2.exe",
-  "changelog": "Mejoras varias.",
+  "version": "v8.4.3",
+  "url_exe": "https://github.com/UlisesUzcategui/stockpro-updates/releases/download/v8.4.3/StockPro_Setup_v8.4.3.exe",
+  "changelog": "Mejoras en modulo ABC Ventas",
   "mandatory": false,
-  "hash_sha256": "3B3B8AA71436650E6EB53DB8798005AFE788E0374A9E8E3AFAA010F5B9F9C754"
+  "hash_sha256": "CC1D0F2E243EDD7991FF4E6568DF9E927546D07EA88DAA6468C47D1C5AF9ACB2"
 }
